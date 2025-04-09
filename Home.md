@@ -10,7 +10,7 @@
 
 ## 📌 Quick Links
 
-- [🚀 Devlog: Scaling to Millions of Servers](https://www.infini.bot/devlog)
+- [🚀 Devlog: Scaling to Millions of Servers](Devlog-1)
 
 ---
 
