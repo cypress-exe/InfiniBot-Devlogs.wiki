@@ -6,7 +6,7 @@ Greetings!
 The massive update to Infinibot is on its way to completion! In this series of devlogs, I'll share the details of the changes and improvements made to the bot. The development process has been a long and challenging one, but I'm excited to say that the end result will be well worth it!
 
 ## A New Era for the Bot
-The bot has been around for a while, and over time, it's accumulated a lot of features and functionality. However, as with any complex project, this has also led to some technical debt and performance issues. Fortunately, many of these issues have been addressed in this update. Between all of the changes, InfiniBot's codebase will be significantly improved, positioning InfiniBot as a leader in terms of efficiency, reliability, and stability, with the capability to support a millions of servers simultaneously.
+The bot has been around for a while, and over time, it's accumulated a lot of features and functionality. However, as with any complex project, this has also led to some technical debt and performance issues. Fortunately, many of these issues have been addressed in this update. Between all of the changes, InfiniBot's codebase will be significantly improved, positioning InfiniBot as a leader in terms of efficiency, reliability, and stability, with the capability to support millions of servers simultaneously.
 
 ### What's Changed?
 The update involves a significant overhaul of the bot's codebase. Almost every line of code has been rewritten, and significant improvements have been made to the bot's architecture, performance, and reliability. Some new features and functionality have also been added.
