@@ -1,4 +1,4 @@
-# InfiniBot Wiki
+# InfiniBot Devlogs
 
 *Your all-in-one, 100% free Discord bot designed to enhance your server's experience.*
 
