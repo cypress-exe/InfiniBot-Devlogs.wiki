@@ -1,5 +1,5 @@
 # Devlog 1: InfiniBot Scaling to Millions of Servers
-![](resources/devlog-1/dev1-header.png "Header")
+![](resources/devlog-1/header.png "Header")
 
 Greetings!
 
@@ -35,3 +35,9 @@ Here's a sneak peek at the things that future devlogs will contain:
 
 ## Stay Tuned!
 The full extent of the changes will be revealed in the coming weeks, and the end result is going to be incredible. Stay tuned for more updates, and get ready to experience the best version of the bot yet, while being entirely free—forever!
+
+Cheers,
+
+---
+### Sources
+Header image generated with [ChatGPT](https://www.chatgpt.com)

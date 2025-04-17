@@ -10,7 +10,8 @@
 
 ## 📌 Quick Links
 
-- [🚀 Devlog: Scaling to Millions of Servers](Devlog-1)
+- [Devlog 1: Scaling to Millions of Servers](Devlog-1)
+- [Devlog 2: Behind the Scenes: InfiniBot's Database Overhaul](Devlog-2)
 
 ---
 
