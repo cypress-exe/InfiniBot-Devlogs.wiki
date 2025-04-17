@@ -49,6 +49,5 @@ Cheers,
 
 ---
 ### Sources
-WAL description image sourced from: https://www.intel.com/content/www/us/en/developer/articles/technical/optimizing-write-ahead-logging-with-intel-optane-persistent-memory.html
-
-Header, SQL, and Lazy-Loading image generated with [ChatGPT](https://www.chatgpt.com)
+> _WAL description image sourced from [intel](https://www.intel.com/content/www/us/en/developer/articles/technical/optimizing-write-ahead-logging-with-intel-optane-persistent-memory.html)_.  
+> _Header, SQL, and Lazy-Loading image generated with [ChatGPT](https://www.chatgpt.com)_.

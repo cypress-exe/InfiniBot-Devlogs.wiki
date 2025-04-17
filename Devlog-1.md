@@ -40,4 +40,4 @@ Cheers,
 
 ---
 ### Sources
-Header image generated with [ChatGPT](https://www.chatgpt.com)
+> _Header image generated with [ChatGPT](https://www.chatgpt.com)_.
