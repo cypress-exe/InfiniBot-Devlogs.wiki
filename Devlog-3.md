@@ -24,7 +24,7 @@ The new system is much more robust. By enabling up to 1,000 messages per server 
 
 The new system carefully manages the limited message storage. If a channel is deleted, InfiniBot will automatically discard all messages from that channel, allowing more relevant messages to be stored instead. In addition, InfiniBot will check every night if there are any messages that are old enough to be deleted, or if a single server has over 1,000 messages stored, in which case it deletes some of the oldest ones to ensure that InfiniBot's storage doesn't become overloaded. This is all made possible by the new SQL database, which can efficiently do these maintenance queries on scale.
 
-The new database storage system for message logging has been tested carefully and throughoughly under load, provoking confidence that it will work seamlessly when deployed.
+The new database storage system for message logging has been tested carefully and thoroughly under load, provoking confidence that it will work seamlessly when deployed.
 
 ![](resources/devlog-3/message-logging-screenshot-with-media.png "Message Logging Screenshot With Media")
 
