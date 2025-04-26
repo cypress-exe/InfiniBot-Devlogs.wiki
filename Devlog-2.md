@@ -33,7 +33,7 @@ The way InfiniBot responds to database requests is another noteworthy enhancemen
 
 ![](resources/devlog-2/lazy-loading.png "A high-level graphic of lazy-loading.")
 
-The new system takes a far more focused approach. InfiniBot now only requests the information that's actually needed, reducing the load on the database and improving performance. Furthermore, the bot no longer requests databases for each and every message sent, which enhances performance and lowers latency even more. This approach also uses lazy loading to significantly increase performance and decrease the bot's memory footprint. The bot now only loads the information when it is truly required, as opposed to loading all the information for a server or feature when it is first created.
+The new system takes a far more focused approach. InfiniBot now only requests the information that's actually needed, reducing the load on the database and improving performance. Furthermore, the bot no longer makes multiple database requests for each and every message sent, which enhances performance and lowers latency even more. This approach also uses lazy loading to significantly increase performance and decrease the bot's memory footprint. The bot now only loads the information when it is truly required, as opposed to loading all the information for a server or feature when it is first created.
 
 ## Codebase Security and Reliability
 The new database system was an important turning point in InfiniBot's development, and took nearly half a year to develop and test. This code is absolutely foundational to InfiniBot's entire codebase, so it had to be designed with the utmost care, since a single bug could result in thousands of users' data being lost forever.
