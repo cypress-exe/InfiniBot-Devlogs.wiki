@@ -22,7 +22,13 @@ The new system is much more robust. By enabling up to 1,000 messages per server 
 
 ![](resources/devlog-3/message-logging-screenshot.png "Message Logging Screenshot")
 
-The logging messages have also been slightly updated to contain more useful information and handle edge-cases better.
+The new system carefully manages the limited message storage. If a channel is deleted, InfiniBot will automatically discard all messages from that channel, allowing more relevant messages to be stored instead. In addition, InfiniBot will check every night if there are any messages that are old enough to be deleted, or if a single server has over 1,000 messages stored, in which case it deletes some of the oldest ones to ensure that InfiniBot's storage doesn't become overloaded. This is all made possible by the new SQL database, which can efficiently do these maintenance queries on scale.
+
+The new database storage system for message logging has been tested carefully and throughoughly under load, provoking confidence that it will work seamlessly when deployed.
+
+![](resources/devlog-3/message-logging-screenshot-with-media.png "Message Logging Screenshot With Media")
+
+Finally, the logging messages have also been slightly updated to contain more useful information and handle edge-cases better. It's important to note that although there have been some improvements to the storage length of images and files, they won't be stored for as long as text will be.
 
 ## Easier Deployment with Docker Containers
 ![](resources/devlog-3/docker-header.png "Docker Header Image")
