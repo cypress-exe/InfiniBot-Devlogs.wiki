@@ -13,6 +13,7 @@
 - [Devlog 1: Scaling to Millions of Servers](Devlog-1)
 - [Devlog 2: Behind the Scenes: InfiniBot's Database Overhaul](Devlog-2)
 - [Devlog 3: Improved Message Logs and Codebase](Devlog-3)
+- [Devlog 4: Error Handling and Logging](Devlog-4)
 
 ---
 
