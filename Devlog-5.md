@@ -43,7 +43,7 @@ Furthermore, users can now configure what time of day InfiniBot will send the bi
 ![](resources/devlog-5/timezone-menu.png "Timezone Menu")
 This also aids in the backend to spread out scheduled tasks during downtimes.
 
-* **Improved message customizations:** Users can now customize join/leave messages even further.
+* **Improved message customizations:** Users can now customize various messages further. In addition, the process of referencing channels has been simpified, with InfiniBot doing the conversion automatically between #channel and the <#channel_id> that Discord expects.
 * **Improved invite detection:** InfiniBot's invite detection has been improved to reduce false negatives and increase its versatility.
 * **Major optimizations:** There have been massive optimizations made to scheduled actions, making InfiniBot even more efficient during these peak times.
 
