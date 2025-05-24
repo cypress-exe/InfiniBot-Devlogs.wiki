@@ -15,6 +15,7 @@
 - [Devlog 3: Improved Message Logs and Codebase](Devlog-3)
 - [Devlog 4: Error Handling and Logging](Devlog-4)
 - [Devlog 5: New Updates and Enhanced Features](Devlog-5)
+- [Devlog 6: The Future of InfiniBot](Devlog-6)
 
 ---
 

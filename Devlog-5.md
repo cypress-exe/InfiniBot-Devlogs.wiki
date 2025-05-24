@@ -30,7 +30,7 @@ Additionally, with Discord's latest updates, there are even more tools for devel
 
 In addition, InfiniBot will be getting an exciting, brand-new website to provide help-articles and other information! Much like this website for devlogs, users of InfiniBot will now be directed to a website with better formatted help-articles to bypass the limitations of Discord's embedded messages.
 
-This website will be a GitHub Wiki, meaning others can contribute to keep it maintained, providing accurate and useful information to InfiniBot's userbase.
+This website will be hosted by GitHub, meaning others can contribute to keep it maintained, providing accurate and useful information to InfiniBot's userbase.
 
 ## New Features
 
